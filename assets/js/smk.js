@@ -79,7 +79,7 @@ function render() {
     </div>
     <div class="alert info small">
       Isi <b>metode UKK</b> dan <b>instansi mitra</b> untuk setiap konsentrasi keahlian (KK) di bawah, lalu tekan <b>Simpan</b> pada KK tersebut.
-      Daftar KK diambil dari Dapodik (KK dengan siswa kelas XII/XIII). Isian bisa diubah kapan saja dan setiap perubahan tercatat di riwayat.
+      Daftar KK diambil dari Dapodik (konsentrasi keahlian yang memiliki siswa). Isian bisa diubah kapan saja dan setiap perubahan tercatat di riwayat.
       Bila daftar KK tidak sesuai kenyataan, gunakan tombol <b>Laporkan ketidaksesuaian KK</b>.
     </div>
     <div class="row" style="justify-content:flex-end"><button class="btn" id="btn-unduh">Unduh data isian (Excel)</button><button class="btn" id="btn-lapor">Laporkan ketidaksesuaian KK</button></div>
