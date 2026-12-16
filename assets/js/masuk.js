@@ -25,7 +25,7 @@ $('#f-smk').addEventListener('submit', async e => {
   try {
     const s = await api.getSekolah(npsn);
     if (!s) {
-      box.innerHTML = `<div class="alert bad">NPSN ${esc(npsn)} tidak ditemukan. Sistem hanya memuat SMK yang memiliki siswa kelas XII/XIII di Dapodik. Hubungi Dinas Pendidikan bila sekolah Anda belum terdaftar.</div>`;
+      box.innerHTML = `<div class="alert bad">NPSN ${esc(npsn)} tidak ditemukan. Periksa kembali NPSN Anda. Sistem memuat SMK yang tercatat di Dapodik per 27 September 2026; hubungi Dinas Pendidikan bila sekolah Anda belum terdaftar.</div>`;
       return;
     }
     ditemukan = s;
